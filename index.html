@@ -4,133 +4,122 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mambaul Izzi — Software Engineer &amp; System Analyst</title>
-<meta name="description" content="Portofolio Mambaul Izzi, S.T., M.Kom. Aplikasi web, mobile, dan AI. Nerjemahin kebutuhan user jadi sistem yang dipakai.">
+<meta name="description" content="Portofolio Mambaul Izzi, S.T., M.Kom. Web, mobile, dan AI. Nerjemahin kebutuhan user jadi sistem yang dipakai.">
 <meta property="og:title" content="Mambaul Izzi — Portofolio">
 <meta property="og:description" content="Nerjemahin kebutuhan user jadi sistem yang dipakai.">
 <meta property="og:image" content="https://izziiii.github.io/assets/img/sampai.jpg">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2317171A'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' fill='white' text-anchor='middle'%3EMI%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230B0B0C'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='900' font-size='26' fill='white' text-anchor='middle'%3EMI%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-:root{--bg:#EAEBE6;--ink:#17171A;--muted:#4A4B52;--soft:#55565C;--blue:#2D5BFF;--blue-d:#1F3FBF;--blue-s:#DCE4FF;--card:#FFFFFF;--chip:#F1F2EE;--line:#D6D7D1}
+:root{--ink:#0B0B0C;--gray:#8E8E93;--muted:#6E6E73;--tile:#F4F4F5;--line:#E5E5E7;--red:#E8362A}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background-color:var(--bg);background-image:radial-gradient(rgba(23,23,26,.07) 1.5px,transparent 1.5px);background-size:30px 30px;font-family:'Inter',system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none;transition:color .15s}
+a:hover{color:var(--red)}
 img{display:block;max-width:100%}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 40px;display:flex;flex-direction:column;gap:112px}
-.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.5px;color:var(--soft);text-transform:uppercase}
-.card{background:var(--card);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:14px;min-width:0}
-.chip{height:34px;padding:0 13px;border-radius:17px;background:var(--chip);font-size:14px;font-weight:600;display:inline-flex;align-items:center;white-space:nowrap}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.btn{height:56px;padding:0 26px;border-radius:28px;font-size:16px;font-weight:700;display:inline-flex;align-items:center;gap:10px;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-dark{background:var(--ink);color:#fff}.btn-light{background:#fff}
-.hl{background:var(--blue);color:#fff;padding:0 .18em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-h1,h2{margin:0;font-weight:900;line-height:1.04}
-h1{font-size:clamp(44px,7vw,92px);letter-spacing:-.045em}
-h2{font-size:clamp(34px,5vw,60px);letter-spacing:-.04em}
-.sec{display:flex;flex-direction:column;gap:32px}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:20px}
-.sec-head>div:first-child{display:flex;flex-direction:column;gap:12px}
 p{margin:0}
-.desc{font-size:16px;color:var(--muted);line-height:1.55}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,40px) 48px;display:flex;flex-direction:column;gap:128px}
+.h{font-family:'Inter Tight',sans-serif;font-weight:700;letter-spacing:-.045em;line-height:.98;margin:0}
+.g{color:var(--gray)}
+.h2{font-size:clamp(38px,5.4vw,72px)}
+.num{font-family:'Inter Tight',sans-serif;font-size:22px;font-weight:700;color:var(--gray)}
+.sec{display:flex;flex-direction:column;gap:40px}
+.head{display:flex;flex-direction:column;gap:14px}
+.tile{background:var(--tile);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.pill{height:36px;padding:0 16px;border-radius:18px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;white-space:nowrap;background:var(--tile);border:0;color:var(--ink);font-family:'Inter',sans-serif}
+.pill.dark{background:var(--ink);color:#fff}
+.pill.red{background:var(--red);color:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.desc{font-size:17px;line-height:1.5;color:var(--muted)}
 
-/* nav */
-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:24px}
-.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
-.logo span{width:42px;height:42px;border-radius:14px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900}
-.menu{display:flex;gap:6px;background:#fff;border-radius:26px;padding:6px;flex-wrap:wrap}
-.menu a{padding:10px 16px;border-radius:20px;font-size:15px;font-weight:600}
-.menu a:hover,.menu a.on{background:var(--ink);color:#fff}
-.status{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#3B3C42}
-.status i{width:9px;height:9px;border-radius:5px;background:#1F9D57}
+nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding-top:32px}
+.brand{font-family:'Inter Tight',sans-serif;font-size:20px;font-weight:700;letter-spacing:-.03em}
+.brand sup{font-size:10px}
+.links{display:flex;gap:28px;flex-wrap:wrap;font-size:15px;font-weight:500}
+.dots{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--gray)}
+.dots span{display:flex;gap:6px}
+.dots i{width:7px;height:7px;border-radius:4px;background:#D1D1D6}
+.dots i.on{background:var(--ink)}
 
-/* hero */
-.hero{display:flex;flex-wrap:wrap;align-items:center;gap:56px;margin-top:-32px}
-.hero-text{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:28px}
-.hero-text p{max-width:580px;font-size:20px;line-height:1.6;color:#3B3C42}
-.hero-art{flex:1 1 380px;min-width:0;height:520px;position:relative}
-.hero-art img{position:absolute;width:56%;object-fit:cover;object-position:top;border-radius:26px;box-shadow:0 30px 60px rgba(23,23,26,.16)}
-.hero-art .a{left:0;top:70px;height:380px;transform:rotate(-6deg)}
-.hero-art .b{right:0;top:30px;height:380px;transform:rotate(5deg)}
-.hero-art .c{left:22%;top:120px;height:400px;box-shadow:0 40px 70px rgba(23,23,26,.22)}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px;margin-top:-40px}
+.hero-t{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:32px}
+.hero-t h1{font-size:clamp(48px,7.4vw,104px)}
+.hero-t p{max-width:520px;font-size:22px;line-height:1.45;color:var(--muted)}
+.cta{height:58px;padding:0 8px 0 28px;border-radius:29px;background:var(--ink);color:#fff;font-size:16px;font-weight:600;display:inline-flex;align-items:center;gap:18px}
+.cta:hover{color:#fff}
+.cta b{width:42px;height:42px;border-radius:21px;background:#fff;display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.cta:hover b{transform:translateX(3px)}
+.ghost{height:58px;padding:0 26px;border-radius:29px;background:var(--tile);font-size:16px;font-weight:600;display:inline-flex;align-items:center}
+.hero-a{flex:1 1 380px;min-width:0;height:660px;position:relative}
+.hero-a .blk{position:absolute;right:10%;top:90px;width:56%;height:400px;background:var(--red);transform:rotate(-6deg);border-radius:4px}
+.hero-a img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:640px;width:auto;max-width:none;-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent);mask-image:linear-gradient(to bottom,#000 82%,transparent)}
+.hero-a .cap{position:absolute;left:0;bottom:8px;display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--gray)}
+.hero-a .cap b{font-family:'Inter Tight',sans-serif;font-size:16px;font-weight:700;color:var(--ink);letter-spacing:-.02em}
 
-/* bento */
-.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.span2{grid-column:span 2}
-.big{font-size:44px;font-weight:900;letter-spacing:-.03em}
-.dark{background:var(--ink);color:#fff}
-.tr{display:flex;flex-wrap:wrap;gap:14px}
-.tr>div{flex:1 1 220px;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px}
-.tr b{font-size:13px}
-.tr span{font-size:22px;font-weight:700;line-height:1.35}
+.icons{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.icons div{display:flex;flex-direction:column;align-items:center;gap:12px;font-size:16px;color:var(--muted)}
+.icons span{width:100%;height:120px;border-radius:24px;background:var(--tile);display:flex;align-items:center;justify-content:center}
+.stack{border-top:1px solid var(--line);padding-top:28px}
 
-/* projects */
-.filters{display:flex;gap:6px;flex-wrap:wrap;background:#fff;border-radius:24px;padding:6px}
-.filters button{height:40px;padding:0 16px;border:0;border-radius:20px;background:transparent;font:600 14px Inter,sans-serif;color:var(--ink);cursor:pointer}
-.filters button.on{background:var(--ink);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
-.proj{padding:14px 14px 22px;transition:transform .2s}
-.proj:hover{transform:translateY(-4px)}
-.proj img{width:100%;height:340px;object-fit:cover;object-position:top;border-radius:20px;background:#E3E4DF}
-.proj .body{padding:4px 8px 0;display:flex;flex-direction:column;gap:8px}
-.proj .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.proj h3{margin:0;font-size:22px;font-weight:800}
+.bar{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:24px}
+.proj{display:flex;flex-direction:column;gap:18px}
+.proj .pic{height:380px;border-radius:24px;overflow:hidden;background:var(--tile)}
+.proj .pic img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
+.proj:hover .pic img{transform:scale(1.03)}
+.proj .t{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.proj h3{font-size:28px;letter-spacing:-.03em}
+.proj .pill{height:30px;font-size:13px}
 .proj.hide{display:none}
-.more{justify-content:space-between}
-.more .pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.more .pics img{width:100%;height:150px;object-fit:cover;object-position:top;border-radius:16px}
+.more{height:380px;justify-content:space-between;padding:32px}
+.more .h{font-size:40px}
+.go{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600}
+.go b{width:40px;height:40px;border-radius:20px;background:var(--ink);display:flex;align-items:center;justify-content:center}
 
-/* research */
 .list{border-bottom:1px solid var(--line)}
-.row{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:20px;align-items:center;padding:22px 4px;border-top:1px solid var(--line)}
-.row h3{margin:0 0 4px;font-size:21px;font-weight:800}
-.row p{font-size:15px;color:var(--muted)}
-.run{background:#FFE7C2;color:#8A4B00}.pub{background:var(--blue-s);color:var(--blue-d)}
-.hki{flex-direction:row;align-items:center;gap:18px}
-.hki .ic{width:52px;height:52px;flex:none;border-radius:16px;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.row{display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:24px;align-items:center;padding:24px 0;border-top:1px solid var(--line)}
+.row .num{font-size:18px}
+.row h3{font-size:26px;letter-spacing:-.025em;line-height:1.15;margin-bottom:4px}
+.row p{font-size:16px;color:var(--muted)}
+.run{background:#FDE7E5;color:#B42318}
 
-/* about */
-.about{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
-.photo{flex:1 1 340px;padding:14px;gap:0}
-.photo img{width:100%;height:380px;object-fit:cover;object-position:center 20%;border-radius:20px}
-.about-r{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
-.job{padding:20px 24px;gap:6px}
-.job .t{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-.job b{font-size:19px;font-weight:800}
-
-/* steps & notes */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.cards small{font-size:14px;font-weight:600;color:var(--gray)}
+.cards h3{font-size:26px;letter-spacing:-.025em;line-height:1.15}
+.cards p{font-size:16px;line-height:1.5;color:var(--muted)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.num{width:44px;height:44px;border-radius:22px;background:var(--blue-s);color:var(--blue-d);font-weight:900;display:flex;align-items:center;justify-content:center}
-.steps h3,.note h3{margin:0;font-size:22px;font-weight:800;line-height:1.3}
-.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
-.note{flex-direction:row;gap:20px;align-items:center;padding:16px}
-.note .cv{width:150px;height:168px;flex:none;object-fit:cover;object-position:top;border-radius:18px}
-.note .cv-txt{background:var(--blue);color:#fff;padding:16px;display:flex;align-items:flex-end;font-size:20px;font-weight:900;line-height:1.1}
+.steps .n{font-size:48px;color:var(--red)}
+.steps h3{font-size:24px;letter-spacing:-.02em}
+.steps p{font-size:16px;line-height:1.5;color:var(--muted)}
 
-/* contact */
-.contact{background-color:var(--ink);background-image:radial-gradient(rgba(255,255,255,.06) 1.5px,transparent 1.5px);background-size:30px 30px;color:#fff;border-radius:40px;padding:clamp(32px,6vw,72px);display:flex;flex-direction:column;gap:32px}
-.contact h2{font-size:clamp(38px,6vw,80px)}
-.contact .links{display:flex;gap:12px;flex-wrap:wrap}
-.contact .links a{height:58px;padding:0 24px;border-radius:29px;background:#26272D;font-size:16px;font-weight:600;display:inline-flex;align-items:center}
-.contact .links a.mail{background:var(--blue);font-weight:700}
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--soft);margin-top:-64px}
+.contact{border-top:1px solid var(--line);padding-top:72px;display:flex;flex-direction:column;gap:36px}
+.contact h2{font-size:clamp(42px,6.4vw,92px)}
+.mail{align-self:flex-start;max-width:100%;background:var(--ink);color:#fff;border-radius:48px;padding:14px 14px 14px 36px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.mail:hover{color:#fff}
+.mail .h{font-size:22px;letter-spacing:-.02em;line-height:1.2}
+.mail i{width:1px;height:44px;background:#3A3A3C}
+.mail span{font-size:20px;font-weight:600}
+.mail b{width:56px;height:56px;border-radius:28px;background:#fff;display:flex;align-items:center;justify-content:center}
+.social{display:flex;gap:28px;flex-wrap:wrap;font-size:16px;font-weight:600}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--gray);margin-top:-72px}
 
 @media (max-width:700px){
-  .wrap{gap:80px}
-  .span2{grid-column:auto}
-  .menu{order:3;width:100%;justify-content:space-between}
-  .status{display:none}
-  .hero{margin-top:-16px;gap:32px}
-  .hero-art{height:400px}
-  .hero-art .a,.hero-art .b{height:290px}.hero-art .c{height:310px;top:90px}
+  .wrap{gap:88px}
+  .dots{display:none}
+  .links{gap:20px}
+  .hero{margin-top:-24px}
+  .hero-a{height:520px}
+  .hero-a img{height:510px}
+  .hero-a .blk{height:300px;top:70px;right:6%;width:64%}
   .row{grid-template-columns:1fr;gap:8px}
-  .note{flex-direction:column;align-items:stretch}
-  .note .cv{width:100%}
-  footer{margin-top:-40px}
+  .mail{border-radius:28px;padding:20px}
+  .mail i{display:none}
+  .mail span{font-size:17px;word-break:break-all}
+  footer{margin-top:-48px}
 }
 </style>
 </head>
@@ -138,155 +127,112 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-s
 <div class="wrap">
 
 <nav>
-  <a href="#" class="logo"><span>MI</span>Mambaul Izzi</a>
-  <div class="menu">
-    <a href="#karya">Karya</a>
-    <a href="#riset">Riset</a>
-    <a href="#tentang">Tentang</a>
-    <a href="#kontak">Kontak</a>
-  </div>
-  <span class="status"><i></i>Terbuka untuk kolaborasi</span>
+  <a href="#" class="brand">Mambaul Izzi<sup>®</sup></a>
+  <div class="links"><a href="#karya">Karya</a><a href="#riset">Riset</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></div>
+  <span class="dots"><span><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span>01 / 06</span>
 </nav>
 
 <section class="hero">
-  <div class="hero-text">
-    <span class="mono">Mambaul Izzi, S.T., M.Kom · Pekanbaru</span>
-    <h1>Nerjemahin kebutuhan user jadi <span class="hl">sistem yang dipakai.</span></h1>
-    <p>Software engineer dan analis sistem. Membangun aplikasi web, mobile, dan AI, dengan minat di medical imaging dan computer vision.</p>
-    <div class="chips">
-      <a href="#karya" class="btn btn-dark">Lihat karya
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a href="assets/CV_Mambaul_Izzi_2026.pdf" class="btn btn-light" download>Unduh CV (PDF)</a>
+  <div class="hero-t">
+    <h1 class="h">Nerjemahin kebutuhan user <span class="g">jadi sistem yang dipakai.</span></h1>
+    <p>Software engineer dan analis sistem. Web, mobile, dan AI, dengan minat di medical imaging.</p>
+    <div class="pills" style="gap:12px">
+      <a href="#karya" class="cta">Lihat karya<b><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+      <a href="assets/CV_Mambaul_Izzi_2026.pdf" class="ghost" download>Unduh CV</a>
     </div>
   </div>
-  <div class="hero-art" aria-hidden="true">
-    <img class="a" src="assets/img/kapanya.jpg" alt="">
-    <img class="b" src="assets/img/anabulku.jpg" alt="">
-    <img class="c" src="assets/img/sampai.jpg" alt="">
+  <div class="hero-a" aria-hidden="true">
+    <span class="blk"></span>
+    <img src="assets/img/foto.webp" alt="">
+    <span class="cap"><b>Mambaul Izzi, S.T., M.Kom</b>Pekanbaru, Indonesia</span>
   </div>
 </section>
 
-<section class="bento">
-  <div class="card dark span2">
-    <span class="mono" style="color:#9DB1FF">Contoh terjemahan</span>
-    <div class="tr">
-      <div style="background:#26272D"><b style="color:#A9AAB2">USER BILANG</b><span>"Bikinin template Excel aja."</span></div>
-      <div style="background:var(--blue)"><b style="color:var(--blue-s)">SISTEM BACANYA</b><span>Input sekali, rekap dan hitungan otomatis.</span></div>
-    </div>
+<section class="sec">
+  <h2 class="h h2">Sistem bagus bukan soal fitur banyak. <span class="g">Tapi keputusan yang tepat.</span></h2>
+  <div class="icons">
+    <div><span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v12H3zM8 21h8M12 17v4"/></svg></span>Web</div>
+    <div><span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2h10v20H7zM11 18h2"/></svg></span>Mobile</div>
+    <div><span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a4 4 0 0 0-4 4v1a4 4 0 0 0-2 7 4 4 0 0 0 6 3 4 4 0 0 0 6-3 4 4 0 0 0-2-7V7a4 4 0 0 0-4-4zM12 3v18"/></svg></span>AI</div>
+    <div><span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-4l-2-3h-2l-2 3H5a2 2 0 0 1-2-2z"/></svg></span>AR / VR</div>
+    <div><span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>Database</div>
+    <div><span><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v6H4zM4 14h16v6H4zM8 7h.01M8 17h.01"/></svg></span>Server</div>
   </div>
-  <div class="card"><span class="mono">Pendidikan</span><span class="big">M.Kom</span><p class="desc">Magister Teknik Informatika, ITS Surabaya. Sarjana dari Universitas Riau.</p></div>
-  <div class="card"><span class="mono">Berkarya</span><span class="big">Sejak 2022</span><p class="desc">Dari software developer sampai IT corporate regional.</p></div>
-  <div class="card span2"><span class="mono">Stack</span>
-    <div class="chips"><span class="chip">PHP · Laravel</span><span class="chip">CodeIgniter</span><span class="chip">JavaScript</span><span class="chip">Python</span><span class="chip">Kotlin · Java</span><span class="chip">Flutter</span><span class="chip">MySQL · PostgreSQL</span><span class="chip">Docker</span><span class="chip">Ubuntu Server</span><span class="chip">Deep Learning</span><span class="chip">Computer Vision</span><span class="chip">Unity AR/VR</span></div>
-  </div>
-  <a href="#riset" class="card span2" style="background:var(--blue-s);flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap">
-    <div style="display:flex;flex-direction:column;gap:6px"><span class="mono" style="color:var(--blue-d)">Riset</span><span style="font-size:26px;font-weight:800;letter-spacing:-.02em">AI untuk citra medis, 2 publikasi jurnal, 2 HKI.</span></div>
-    <span class="btn" style="height:48px;padding:0 20px;background:var(--blue);color:#fff;font-size:15px">Lihat riset</span>
-  </a>
+  <div class="pills stack"><span class="pill">Laravel</span><span class="pill">CodeIgniter</span><span class="pill">Python</span><span class="pill">JavaScript</span><span class="pill">Kotlin</span><span class="pill">Flutter</span><span class="pill">PostgreSQL</span><span class="pill">Docker</span><span class="pill">Ubuntu Server</span><span class="pill">Computer Vision</span><span class="pill">Unity AR/VR</span></div>
 </section>
 
 <section id="karya" class="sec">
-  <div class="sec-head">
-    <div><span class="mono">01 · Karya pilihan</span><h2>Yang sudah dikerjakan.</h2></div>
-    <div class="filters" role="group" aria-label="Filter karya">
-      <button type="button" class="on" data-f="all">Semua</button>
-      <button type="button" data-f="mobile">Mobile</button>
-      <button type="button" data-f="web">Web</button>
-      <button type="button" data-f="ai">AI &amp; AR/VR</button>
+  <div class="bar">
+    <div class="head"><span class="num">01.</span><h2 class="h h2">Karya pilihan. <span class="g">Dari ide sampai jalan.</span></h2></div>
+    <div class="pills" id="filters" role="group" aria-label="Filter karya">
+      <button type="button" class="pill dark" data-f="all">Semua</button>
+      <button type="button" class="pill" data-f="mobile">Mobile</button>
+      <button type="button" class="pill" data-f="web">Web</button>
+      <button type="button" class="pill" data-f="ai">AI &amp; AR/VR</button>
     </div>
   </div>
   <div class="grid">
-    <a href="#" class="card proj" data-c="mobile"><img src="assets/img/sampai.jpg" alt="Tampilan aplikasi Sampai" loading="lazy">
-      <div class="body"><div class="top"><h3>Sampai</h3><span class="mono">Mobile · 2026</span></div><p class="desc">Lacak semua paket dari banyak kurir dalam satu layar.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Clean UI</span></div></div></a>
-    <a href="#" class="card proj" data-c="mobile"><img src="assets/img/kapanya.jpg" alt="Tampilan aplikasi Kapan Ya?" loading="lazy">
-      <div class="body"><div class="top"><h3>Kapan Ya?</h3><span class="mono">Mobile · 2026</span></div><p class="desc">Catat kapan terakhir kali melakukan hal-hal kecil yang sering lupa.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Glass UI</span></div></div></a>
-    <a href="#" class="card proj" data-c="mobile"><img src="assets/img/anabulku.jpg" alt="Tampilan aplikasi Anabulku" loading="lazy">
-      <div class="body"><div class="top"><h3>Anabulku</h3><span class="mono">Mobile · 2026</span></div><p class="desc">Klinik hewan dengan paspor sehat, booking, dan kabar rawat inap.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Animasi 3D</span></div></div></a>
-    <a href="#" class="card proj" data-c="ai"><img src="assets/img/riset.jpg" alt="Bedah virtual 3D dari CT scan" loading="lazy">
-      <div class="body"><div class="top"><h3>Bedah Virtual 3D</h3><span class="mono">AI · VR · 2025</span></div><p class="desc">Citra DICOM jadi model 3D untuk perencanaan bedah mandibula dan fibula di VR. Tesis M.Kom ITS.</p><div class="chips"><span class="chip">U-Net</span><span class="chip">DICOM</span><span class="chip">VR</span></div></div></a>
-    <a href="#" class="card proj" data-c="web"><img src="assets/img/laju.jpg" alt="Tampilan web LAJU" loading="lazy">
-      <div class="body"><div class="top"><h3>LAJU Virtual Store</h3><span class="mono">Web · 2026</span></div><p class="desc">Toko sepatu 3D yang bisa diputar dan dijelajahi.</p><div class="chips"><span class="chip">Three.js</span><span class="chip">Interaktif</span></div></div></a>
-    <a href="https://instagram.com/mambaul_izzi" target="_blank" rel="noopener" class="card dark more proj" data-c="mobile ai">
-      <div class="pics"><img src="assets/img/catatin.jpg" alt="" loading="lazy"><img src="assets/img/lapangku.jpg" alt="" loading="lazy"></div>
-      <div style="display:flex;flex-direction:column;gap:10px"><h3 style="font-size:30px;font-weight:900;letter-spacing:-.03em;line-height:1.15">+ Catatin, Lapangku, AR Indoor Navigation</h3><p style="color:#C9CBD3;font-size:16px;line-height:1.5">Arsip lengkap seri Dev App, web, dan AR.</p></div>
-      <span style="display:flex;align-items:center;gap:10px;font-weight:700;color:#9DB1FF">Lihat semua karya →</span>
-    </a>
+    <a href="#" class="proj" data-c="mobile"><div class="pic"><img src="assets/img/sampai.jpg" alt="Tampilan aplikasi Sampai" loading="lazy"></div><div class="t"><h3 class="h">Sampai</h3><span class="pill dark">Mobile</span></div><p class="desc">Lacak paket dari banyak kurir dalam satu layar.</p></a>
+    <a href="#" class="proj" data-c="mobile"><div class="pic"><img src="assets/img/kapanya.jpg" alt="Tampilan aplikasi Kapan Ya?" loading="lazy"></div><div class="t"><h3 class="h">Kapan Ya?</h3><span class="pill dark">Mobile</span></div><p class="desc">Kapan terakhir kali melakukan hal-hal kecil yang sering lupa.</p></a>
+    <a href="#" class="proj" data-c="mobile"><div class="pic"><img src="assets/img/anabulku.jpg" alt="Tampilan aplikasi Anabulku" loading="lazy"></div><div class="t"><h3 class="h">Anabulku</h3><span class="pill dark">Mobile</span></div><p class="desc">Klinik hewan: paspor sehat, booking, kabar rawat inap.</p></a>
+    <a href="#" class="proj" data-c="ai"><div class="pic"><img src="assets/img/riset.jpg" alt="Bedah virtual 3D" loading="lazy"></div><div class="t"><h3 class="h">Bedah Virtual 3D</h3><span class="pill red">AI · VR</span></div><p class="desc">DICOM jadi model 3D untuk perencanaan bedah di VR. Tesis M.Kom ITS.</p></a>
+    <a href="#" class="proj" data-c="web"><div class="pic"><img src="assets/img/laju.jpg" alt="Tampilan web LAJU" loading="lazy"></div><div class="t"><h3 class="h">LAJU Virtual Store</h3><span class="pill">Web</span></div><p class="desc">Toko sepatu 3D yang bisa diputar dan dijelajahi.</p></a>
+    <a href="https://instagram.com/mambaul_izzi" target="_blank" rel="noopener" class="proj tile more" data-c="mobile ai"><span class="h">+ Catatin, Lapangku, <span class="g">AR Indoor Navigation.</span></span><span class="go">Lihat semua karya<b><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></span></a>
   </div>
 </section>
 
 <section id="riset" class="sec">
-  <div class="sec-head"><div><span class="mono">02 · Riset &amp; publikasi</span><h2>AI, citra medis, dan AR.</h2></div></div>
+  <div class="head"><span class="num">02.</span><h2 class="h h2">Riset &amp; publikasi. <span class="g">AI, citra medis, AR.</span></h2></div>
   <div class="list">
-    <div class="row"><span class="mono">2026</span><div><h3>AI-Assisted Radiology Diagnosis</h3><p>Model AI pendukung interpretasi citra radiologi untuk tenaga medis.</p></div><span class="chip run">Berjalan</span></div>
-    <div class="row"><span class="mono">2026</span><div><h3>Automated Radiology Reporting</h3><p>Laporan radiologi otomatis dari hasil analisis citra medis.</p></div><span class="chip run">Berjalan</span></div>
-    <div class="row"><span class="mono">2026</span><div><h3>Multi-Task Learning untuk Klasifikasi Biji Kopi</h3><p>Shared representation untuk efisiensi dan performa model.</p></div><span class="chip run">Berjalan</span></div>
-    <div class="row"><span class="mono">2025</span><div><h3>Mandibular Image Segmentation and 3D Reconstruction using U-Net</h3><p>U-Net dan Res U-Net untuk segmentasi otomatis citra DICOM.</p></div><span class="chip pub">Jurnal JUTI</span></div>
-    <div class="row"><span class="mono">2025</span><div><h3>AR untuk Navigasi Indoor dan Informasi Ruangan</h3><p>Navigasi dalam gedung yang lebih cepat dan intuitif. Unity 3D.</p></div><span class="chip">Riset</span></div>
-    <div class="row"><span class="mono">2022</span><div><h3>Aplikasi Absensi Karyawan Berbasis Barcode</h3><p>Pencatatan kehadiran berbasis web, dipantau real-time.</p></div><span class="chip pub">Jurnal FORDICATE</span></div>
-    <div class="row"><span class="mono">2022</span><div><h3>Aplikasi Skrining Perkembangan Anak (KPSP)</h3><p>Kuesioner kertas jadi aplikasi Android dengan hitungan otomatis.</p></div><span class="chip">Skripsi UNRI</span></div>
+    <div class="row"><span class="num">2026</span><div><h3 class="h">AI-Assisted Radiology Diagnosis</h3><p>Pendukung interpretasi citra radiologi untuk tenaga medis.</p></div><span class="pill run">Berjalan</span></div>
+    <div class="row"><span class="num">2026</span><div><h3 class="h">Automated Radiology Reporting</h3><p>Laporan radiologi otomatis dari hasil analisis citra.</p></div><span class="pill run">Berjalan</span></div>
+    <div class="row"><span class="num">2026</span><div><h3 class="h">Multi-Task Learning, Klasifikasi Biji Kopi</h3><p>Shared representation untuk efisiensi dan performa model.</p></div><span class="pill run">Berjalan</span></div>
+    <div class="row"><span class="num">2025</span><div><h3 class="h">Mandibular Segmentation &amp; 3D Reconstruction using U-Net</h3><p>U-Net dan Res U-Net untuk segmentasi otomatis citra DICOM.</p></div><span class="pill dark">Jurnal JUTI</span></div>
+    <div class="row"><span class="num">2025</span><div><h3 class="h">AR untuk Navigasi Indoor</h3><p>Navigasi dalam gedung yang lebih cepat dan intuitif.</p></div><span class="pill">Riset</span></div>
+    <div class="row"><span class="num">2022</span><div><h3 class="h">Absensi Karyawan Berbasis Barcode</h3><p>Kehadiran berbasis web, dipantau real-time.</p></div><span class="pill dark">Jurnal FORDICATE</span></div>
+    <div class="row"><span class="num">2022</span><div><h3 class="h">Skrining Perkembangan Anak (KPSP)</h3><p>Kuesioner kertas jadi aplikasi Android, hitungan otomatis.</p></div><span class="pill">Skripsi UNRI</span></div>
   </div>
-  <div class="notes">
-    <div class="card hki"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg></span><div style="display:flex;flex-direction:column;gap:4px"><span class="mono">HKI · 2021</span><span style="font-size:17px;font-weight:700;line-height:1.4">Aplikasi AR "Mari Mengenal Tempat Bersejarah di Provinsi Riau"</span></div></div>
-    <div class="card hki"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/></svg></span><div style="display:flex;flex-direction:column;gap:4px"><span class="mono">HKI · 2022</span><span style="font-size:17px;font-weight:700;line-height:1.4">Buku "Bakar Tongkang": Manajemen Pengetahuan Pariwisata Budaya</span></div></div>
-  </div>
+  <div class="pills"><span class="pill" style="height:auto;min-height:44px;white-space:normal;padding:10px 18px">HKI 2021 · Aplikasi AR "Mari Mengenal Tempat Bersejarah di Provinsi Riau"</span><span class="pill" style="height:44px">HKI 2022 · Buku "Bakar Tongkang"</span></div>
 </section>
 
-<section id="tentang" class="about">
-  <div class="card photo">
-    <img src="assets/img/foto.jpg" alt="Foto Mambaul Izzi">
-    <div style="padding:20px 12px 10px;display:flex;flex-direction:column;gap:6px"><span style="font-size:24px;font-weight:900;letter-spacing:-.02em">Mambaul Izzi, S.T., M.Kom</span><span class="desc" style="font-size:15px">Pekanbaru, Indonesia</span></div>
-  </div>
-  <div class="about-r">
-    <div style="display:flex;flex-direction:column;gap:12px"><span class="mono">03 · Tentang</span><h2 style="font-size:clamp(34px,5vw,56px)">Di antara user, sistem, dan riset.</h2></div>
-    <div style="display:flex;flex-direction:column;gap:10px">
-      <div class="card job"><div class="t"><b>Asisten Manajer IT · IT Corporate Regional</b><span class="mono">Agu 2025 – sekarang</span></div><p class="desc" style="font-size:15px">RS Awal Bros Group. Koordinasi sistem dan infrastruktur IT lintas cabang, pengembangan aplikasi internal.</p></div>
-      <div class="card job"><div class="t"><b>Programmer · Software Developer</b><span class="mono">2022 – 2023</span></div><p class="desc" style="font-size:15px">Digital Indonesia Hebat. Aplikasi web internal, integrasi sistem, optimasi query.</p></div>
-      <div class="card job"><div class="t"><b>Magister Teknik Informatika · ITS</b><span class="mono">2023 – 2025</span></div><p class="desc" style="font-size:15px">Sebelumnya Sarjana Teknik Informatika, Universitas Riau (2018 – 2021).</p></div>
-    </div>
-    <div class="chips"><span class="chip" style="background:#fff">Narasumber kuliah tamu Telkom University · 2025</span><span class="chip" style="background:#fff">Narasumber GDSC UNRI · 2022</span><span class="chip" style="background:#fff">BNSP Junior Web Developer</span><span class="chip" style="background:#fff">Cyber Security for Business · 2026</span><span class="chip" style="background:#fff">Asisten lab OOP &amp; Multimedia · UNRI</span></div>
+<section id="tentang" class="sec">
+  <div class="head"><span class="num">03.</span><h2 class="h h2">Tentang. <span class="g">Di antara user, sistem, dan riset.</span></h2></div>
+  <div class="cards">
+    <div class="tile"><small>Agu 2025 – sekarang</small><h3 class="h">Asisten Manajer IT · IT Corporate Regional</h3><p>RS Awal Bros Group. Sistem dan infrastruktur IT lintas cabang, aplikasi internal.</p></div>
+    <div class="tile"><small>2022 – 2023</small><h3 class="h">Programmer · Software Developer</h3><p>Digital Indonesia Hebat. Aplikasi web internal, integrasi sistem.</p></div>
+    <div class="tile"><small>2023 – 2025 · 2018 – 2021</small><h3 class="h">M.Kom ITS · S.T. Universitas Riau</h3><p>Teknik Informatika. Narasumber Telkom University 2025 dan GDSC UNRI 2022.</p></div>
   </div>
 </section>
 
 <section class="sec">
-  <div class="sec-head"><div><span class="mono">04 · Cara kerja</span><h2>Dari obrolan sampai dipakai.</h2></div></div>
+  <div class="head"><span class="num">04.</span><h2 class="h h2">Cara kerja. <span class="g">Dari obrolan sampai dipakai.</span></h2></div>
   <div class="steps">
-    <div class="card"><span class="num">01</span><h3>Dengar dulu</h3><p class="desc">Turun ke user, lihat cara kerja yang sekarang. Permintaan jarang sama dengan kebutuhannya.</p></div>
-    <div class="card"><span class="num">02</span><h3>Petakan alur</h3><p class="desc">Alur, aturan, dan celahnya ketemu sebelum satu baris kode ditulis.</p></div>
-    <div class="card"><span class="num">03</span><h3>Desain &amp; bangun</h3><p class="desc">Prototipe yang bisa dicoba, lalu dibangun bareng tim.</p></div>
-    <div class="card" style="background:var(--blue);color:#fff"><span class="num" style="background:#fff">04</span><h3>Kawal sampai dipakai</h3><p class="desc" style="color:#E3E9FF">Rilis bukan garis finis. Sistem berhasil kalau user nggak balik ke cara lama.</p></div>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="sec-head"><div><span class="mono">05 · Catatan</span><h2>Berbagi dari lapangan.</h2></div><a href="https://instagram.com/mambaul_izzi" target="_blank" rel="noopener" style="font-weight:700">Semua catatan di Instagram →</a></div>
-  <div class="notes">
-    <a href="https://instagram.com/mambaul_izzi" target="_blank" rel="noopener" class="card note"><img class="cv" src="assets/img/nerjemahin.jpg" alt="" loading="lazy"><div style="display:flex;flex-direction:column;gap:8px"><span class="mono">Carousel · 12 slide</span><h3>Kerjaan kami? Nerjemahin.</h3><p class="desc" style="font-size:15px">Bahasa user ke bahasa sistem, dari ide sampai dipakai.</p></div></a>
-    <a href="https://instagram.com/mambaul_izzi" target="_blank" rel="noopener" class="card note"><span class="cv cv-txt">Kenapa user balik ke WA &amp; Excel?</span><div style="display:flex;flex-direction:column;gap:8px"><span class="mono">Carousel · 18 slide</span><h3>Yang disukai vs bikin nyerah</h3><p class="desc" style="font-size:15px">13 catatan UX dari project nyata.</p></div></a>
+    <div class="tile"><span class="h n">01</span><h3 class="h">Dengar dulu</h3><p>Permintaan jarang sama dengan kebutuhannya.</p></div>
+    <div class="tile"><span class="h n">02</span><h3 class="h">Petakan alur</h3><p>Celah ketemu sebelum satu baris kode ditulis.</p></div>
+    <div class="tile"><span class="h n">03</span><h3 class="h">Desain &amp; bangun</h3><p>Prototipe yang bisa dicoba, lalu dibangun bareng tim.</p></div>
+    <div class="tile" style="background:var(--ink);color:#fff"><span class="h n">04</span><h3 class="h">Kawal sampai dipakai</h3><p style="color:#A1A1A6">Berhasil kalau user nggak balik ke cara lama.</p></div>
   </div>
 </section>
 
 <section id="kontak" class="contact">
-  <span class="mono" style="color:#9DB1FF">06 · Kontak</span>
-  <h2>Punya sistem yang belum dipakai user? <span style="color:#9DB1FF">Ngobrol yuk.</span></h2>
-  <div class="links">
-    <a class="mail" href="mailto:mambaulizzi09@gmail.com">mambaulizzi09@gmail.com</a>
-    <a href="https://instagram.com/mambaul_izzi" target="_blank" rel="noopener">Instagram · @mambaul_izzi</a>
+  <h2 class="h">Punya sistem yang belum dipakai user? <span class="g">Ngobrol yuk.</span></h2>
+  <a href="mailto:mambaulizzi09@gmail.com" class="mail"><span class="h">Kirim email<br>untuk kolaborasi</span><i></i><span>mambaulizzi09@gmail.com</span><b><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B0B0C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></b></a>
+  <div class="social">
+    <a href="https://instagram.com/mambaul_izzi" target="_blank" rel="noopener">Instagram ↗</a>
     <!-- GANTI: link LinkedIn kamu -->
-    <a href="https://www.linkedin.com/in/mambaul-i-246144126" target="_blank" rel="noopener">LinkedIn</a>
-    <a href="https://github.com/Izziiii" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/GANTI-USERNAME" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/Izziiii" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
 </section>
 
-<footer><span>© 2026 Mambaul Izzi</span><span class="mono">izziiii.github.io</span></footer>
+<footer><span>© 2026 Mambaul Izzi</span><span>izziiii.github.io</span></footer>
 
 </div>
-
 <script>
-// Filter karya
-document.querySelectorAll('.filters button').forEach(function(btn){
+document.querySelectorAll('#filters button').forEach(function(btn){
   btn.addEventListener('click', function(){
-    document.querySelectorAll('.filters button').forEach(function(b){ b.classList.remove('on'); });
-    btn.classList.add('on');
+    document.querySelectorAll('#filters button').forEach(function(b){ b.classList.remove('dark'); });
+    btn.classList.add('dark');
     var f = btn.dataset.f;
     document.querySelectorAll('.grid .proj').forEach(function(card){
       var cats = (card.dataset.c || '').split(' ');
